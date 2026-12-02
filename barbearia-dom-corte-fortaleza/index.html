@@ -93,6 +93,35 @@ footer{text-align:center;padding:28px 20px;color:var(--text-2);font-size:.9rem}
 .wa-bar svg{width:22px;fill:#fff}
 @media (min-width:768px){.wa-bar{display:none}body{padding-bottom:0}}
 @media (max-width:600px){header nav{display:none}}
+
+/* DESTAQUES */
+.destaques{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.destaques div{padding:22px;border-radius:var(--radius);background:var(--surface);border:1px solid color-mix(in srgb,var(--text) 8%,transparent)}
+.destaques svg{width:34px;height:34px;stroke:var(--accent);fill:none;stroke-width:1.8;margin-bottom:10px}
+.destaques h3{font-size:1.3rem;margin-bottom:4px}
+.destaques p{color:var(--text-2);font-size:.95rem}
+.fala{font-size:.85rem;color:var(--text-2);margin-top:18px}
+/* VARIANTE SPLIT */
+.split .hero{min-height:auto;padding:48px 0 56px;background:var(--bg)}
+.split .hero::after{display:none}
+.split .hero .wrap{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));align-items:center}
+.split .hero h1{color:var(--text)}
+.split .hero p,.split .hero small{color:var(--text-2)}
+.split .hero .selo{background:var(--surface);color:var(--text);border-color:color-mix(in srgb,var(--text) 15%,transparent)}
+.split .arte{border-radius:24px;overflow:hidden;aspect-ratio:1;background:var(--surface)}
+.split .arte svg{width:100%;height:100%;display:block}
+.split .btn-ghost{color:var(--text)}
+/* VARIANTE EDITORIAL */
+.editorial .hero{min-height:auto;padding:56px 0 0;background:var(--bg);display:block}
+.editorial .hero::after{display:none}
+.editorial .hero h1{color:var(--text);font-size:clamp(3.2rem,14vw,8rem);max-width:none;line-height:.9}
+.editorial .hero p,.editorial .hero small{color:var(--text-2)}
+.editorial .hero .selo{background:transparent;color:var(--text);border-color:var(--accent)}
+.editorial .faixa{margin-top:40px;border-block:1px solid var(--accent);overflow:hidden;white-space:nowrap}
+.editorial .faixa span{display:inline-block;padding:14px 0;font-family:var(--font-title);font-size:1.4rem;color:var(--accent);animation:corre 22s linear infinite}
+@keyframes corre{to{transform:translateX(-50%)}}
+.editorial .foto{margin-top:0;aspect-ratio:16/9;max-height:70vh;width:100%;object-fit:cover;display:block}
+.editorial .btn-ghost{color:var(--text)}
 /* REVEAL */
 .reveal{opacity:0;transform:translateY(12px);transition:opacity .5s,transform .5s}
 .reveal.in{opacity:1;transform:none}
@@ -104,7 +133,7 @@ footer{text-align:center;padding:28px 20px;color:var(--text-2);font-size:.9rem}
  "address":{"@type":"PostalAddress","streetAddress":"R. Ana Brito, 1006","addressLocality":"Fortaleza","addressRegion":"CE","addressCountry":"BR"}}
 </script>
 </head>
-<body>
+<body class="split">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.7 3.3 15.7c0 2.2.6 4.4 1.7 6.3L3 29l7.2-1.9c1.8 1 3.9 1.5 5.9 1.5 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.2c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.3 1.1 1.1-4.2-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6C5.1 9.9 10 5.1 16 5.1s10.9 4.9 10.9 10.9-4.9 10.2-10.9 10.2zm6-8.1c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1.1-1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 2.1.9 2.9.9 4 .8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></symbol></svg>
 
 <div class="demo">Prévia de site feita para Barbearia Dom Corte · por Vinicius Moreira</div>
@@ -112,17 +141,19 @@ footer{text-align:center;padding:28px 20px;color:var(--text-2);font-size:.9rem}
   <nav><a href="#servicos">Serviços</a><a href="#local">Onde fica</a><a href="#faq">Dúvidas</a></nav></div></header>
 
 <main>
-<section class="hero"><div class="wrap">
-  <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=900&fm=webp&q=70" width="900" height="600" alt="Barbeiro finalizando um corte" fetchpriority="high">
-  <div class="selos"><span class="selo">★ 5,0 no Google · 14 avaliações</span><span class="selo js-aberto" hidden><i class="dot"></i><span></span></span></div>
-  <h1>Corte e barba no capricho em <em>Aracapé</em></h1>
-  <p>Sem fila e sem espera: escolha seu horário pelo WhatsApp e chegue só na hora.</p>
-  <div class="acoes">
-    <a class="btn js-wa" href="https://wa.me/5585994456929?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio."><svg><use href="#wa"/></svg>Agendar pelo WhatsApp</a>
-    <a class="btn btn-ghost" href="#servicos">Ver serviços ↓</a>
-  </div>
-  <small>Resposta rápida em horário de atendimento</small>
-</div></section>
+<section class="hero"><div class="wrap"><div><div class="selos"><span class="selo">★ 5,0 no Google · 14 avaliações</span><span class="selo js-aberto" hidden><i class="dot"></i><span></span></span></div><h1>Seu momento de cuidado no Aracapé</h1><p>Ambiente acolhedor e climatizado, som de qualidade e atendimento personalizado. Corte e barba sem pressa.</p><div class="acoes"><a class="btn js-wa" href="https://wa.me/5585994456929?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio."><svg><use href="#wa"/></svg>Agendar pelo WhatsApp</a><a class="btn btn-ghost" href="#servicos">Ver serviços ↓</a></div><small>Resposta rápida em horário de atendimento</small></div><div class="arte"><svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustração de barbearia">
+<rect width="400" height="400" fill="#1B3027"/>
+<circle cx="300" cy="90" r="120" fill="#D4945A" opacity=".12"/><circle cx="80" cy="340" r="90" fill="#D4945A" opacity=".08"/>
+<defs><clipPath id="p"><rect x="170" y="70" width="60" height="260" rx="30"/></clipPath></defs>
+<rect x="170" y="70" width="60" height="260" rx="30" fill="#F3EEE4"/>
+<g clip-path="url(#p)"><rect x="170" y="40" width="60" height="22" fill="#D4945A" transform="skewY(-20) translate(0,60)"/><rect x="170" y="92" width="60" height="22" fill="#D4945A" transform="skewY(-20) translate(0,60)"/><rect x="170" y="144" width="60" height="22" fill="#D4945A" transform="skewY(-20) translate(0,60)"/><rect x="170" y="196" width="60" height="22" fill="#D4945A" transform="skewY(-20) translate(0,60)"/><rect x="170" y="248" width="60" height="22" fill="#D4945A" transform="skewY(-20) translate(0,60)"/><rect x="170" y="300" width="60" height="22" fill="#D4945A" transform="skewY(-20) translate(0,60)"/><rect x="170" y="352" width="60" height="22" fill="#D4945A" transform="skewY(-20) translate(0,60)"/></g>
+<rect x="158" y="52" width="84" height="24" rx="12" fill="#D4945A"/><rect x="158" y="324" width="84" height="24" rx="12" fill="#D4945A"/>
+<g transform="translate(270 250) rotate(-30)" fill="none" stroke="#F3EEE4" stroke-width="7" stroke-linecap="round">
+<circle cx="0" cy="0" r="18"/><circle cx="0" cy="56" r="18"/><path d="M14 10 L90 -40 M14 46 L90 -10"/></g>
+<g fill="#D4945A"><circle cx="70" cy="110" r="5"/><circle cx="95" cy="140" r="3"/><circle cx="330" cy="330" r="4"/></g>
+</svg></div></div></section>
+
+<section><div class="wrap reveal"><h2>O clima da Dom Corte</h2><div class="destaques"><div><svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 00-7.8 7.8L12 21.2l8.8-8.8a5.5 5.5 0 000-7.8z"/></svg><h3>Acolhedor</h3><p>Espaço aconchegante para relaxar enquanto cuida do visual.</p></div><div><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><h3>Som ambiente</h3><p>Boa música durante o atendimento.</p></div><div><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.1 15.9M14.5 14.5L20 20M8.1 8.1L12 12"/></svg><h3>Atendimento personalizado</h3><p>O corte pensado para o seu estilo.</p></div></div><p class="fala">Destaques baseados no que os clientes comentam nas avaliações públicas do Google.</p></div></section>
 
 <section id="servicos"><div class="wrap reveal">
   <h2>Serviços</h2>
@@ -150,7 +181,7 @@ footer{text-align:center;padding:28px 20px;color:var(--text-2);font-size:.9rem}
   <div>
     <h2>Onde fica</h2>
     <p class="sub" style="margin-bottom:12px">R. Ana Brito, 1006 – Aracapé, Fortaleza/CE</p>
-    <p class="sub">Horários: consulte pelo WhatsApp.</p>
+    <p class="sub">Abre às 9h e fecha às 20h. Confirme os dias pelo WhatsApp.</p>
     <p style="margin:16px 0"><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Barbearia%20Dom%20Corte%2C%20R.%20Ana%20Brito%2C%201006%20%E2%80%93%20Aracap%C3%A9%2C%20Fortaleza/CE" target="_blank" rel="noopener">Como chegar</a></p>
   </div>
   <div class="mapa"><button class="btn btn-ghost js-mapa" type="button">Ver mapa</button></div>
