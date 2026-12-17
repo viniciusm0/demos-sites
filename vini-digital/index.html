@@ -34,6 +34,15 @@ section{padding:64px 0}h2{font-family:'Space Grotesk',sans-serif;font-size:2rem;
 .final{background:var(--azul);color:#fff;text-align:center}.final h2{color:#fff}.final p{color:#DBEAFE;margin:0 auto 28px;max-width:52ch}.final .btn{background:#fff;color:var(--azul)}.final .btn:hover{background:#EFF6FF}
 footer{padding:28px 0;color:var(--cinza);font-size:.9rem}footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 .zap{position:fixed;right:18px;bottom:18px;width:60px;height:60px;border-radius:50%;background:#16A34A;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.2)}.zap svg{width:30px;height:30px;color:#fff}
+.precos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;align-items:stretch}
+.plano{border:2px solid #E2E8F0;border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:12px}.plano.top{border-color:var(--azul);box-shadow:0 10px 30px rgba(37,99,235,.15)}
+.plano h3{font-family:'Space Grotesk',sans-serif;margin:0;font-size:1.25rem}.valor{font-family:'Space Grotesk',sans-serif;font-size:2rem;font-weight:700}.valor small{font-size:1rem;color:var(--cinza);font-weight:500}
+.plano ul{margin:0;padding-left:20px;color:var(--cinza);flex-grow:1}.plano .btn{justify-content:center}
+.extra{margin-top:20px;color:var(--cinza)}
+.exemplos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.ex{display:block;text-decoration:none;color:var(--tinta);background:#fff;border-radius:16px;padding:28px;border:2px solid #E2E8F0}.ex:hover{border-color:var(--azul)}
+.ex b{font-family:'Space Grotesk',sans-serif;font-size:1.2rem}.ex span{display:block;color:var(--cinza);margin-top:6px}.ex em{display:inline-block;margin-top:12px;color:var(--azul);font-style:normal;font-weight:600}
+details{border-bottom:1px solid #E2E8F0;padding:16px 0}summary{cursor:pointer;font-weight:600;font-size:1.05rem}details p{color:var(--cinza);margin:10px 0 0}
 </style>
 </head>
 <body>
@@ -48,7 +57,7 @@ footer{padding:28px 0;color:var(--cinza);font-size:.9rem}footer .wrap{display:fl
 <p>Sou o Vinicius, da Vini Digital. Ajudo pequenos negócios a atender melhor e vender mais com atendimento automático no WhatsApp, sites, integrações e dados.</p>
 <div class="acoes">
 <a class="btn" href="https://wa.me/558591332837?text=Oi%20Vinicius!%20Quero%20saber%20como%20automatizar%20meu%20atendimento."><svg><use href="#wa"/></svg>Quero automatizar meu atendimento</a>
-<a class="btn btn-sec" href="#servicos">Ver serviços</a>
+<a class="btn btn-sec" href="#precos">Ver preços</a>
 </div>
 </div></section>
 <section id="servicos"><div class="wrap">
@@ -61,7 +70,31 @@ footer{padding:28px 0;color:var(--cinza);font-size:.9rem}footer .wrap{display:fl
 <div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><h3>Análise de dados</h3><p>Relatórios simples de vendas, clientes e agendamentos para você decidir com números na mão.</p></div>
 </div>
 </div></section>
+<section id="precos"><div class="wrap">
+<h2>Preços</h2>
+<p class="sub">Sem fidelidade. Você paga metade para começar e metade na entrega, por Pix.</p>
+<div class="precos">
+<div class="plano top"><span class="tag" style="align-self:flex-start">Mais procurado</span><h3>Atendimento automático no WhatsApp</h3><div class="valor">R$ 97 <small>instalação</small></div><div>+ R$ 49/mês · <b>1º mês grátis</b></div>
+<ul><li>Boas-vindas e mensagem de ausência</li><li>Respostas rápidas (preço, horário, endereço)</li><li>Catálogo de serviços no WhatsApp</li><li>Etiquetas para organizar clientes</li><li>Ajustes inclusos na mensalidade</li></ul>
+<a class="btn" href="https://wa.me/558591332837?text=Oi%20Vinicius!%20Quero%20o%20atendimento%20autom%C3%A1tico."><svg><use href="#wa"/></svg>Quero esse</a></div>
+<div class="plano"><h3>Site profissional</h3><div class="valor">R$ 297</div><div>1 ano no ar · nome do site incluso</div>
+<ul><li>Serviços, avaliações e mapa</li><li>Botão de WhatsApp em todo lugar</li><li>Rápido no celular</li><li>1º mês de ajustes grátis</li></ul>
+<a class="btn btn-sec" href="https://wa.me/558591332837?text=Oi%20Vinicius!%20Quero%20um%20site."><svg><use href="#wa"/></svg>Quero um site</a></div>
+<div class="plano"><h3>Pacote Completo</h3><div class="valor">R$ 347</div><div>+ R$ 49/mês · <b>1º mês grátis</b></div>
+<ul><li>Atendimento automático no WhatsApp</li><li>Site profissional</li><li>Perfil do Google organizado</li></ul>
+<a class="btn btn-sec" href="https://wa.me/558591332837?text=Oi%20Vinicius!%20Quero%20o%20pacote%20completo."><svg><use href="#wa"/></svg>Quero o completo</a></div>
+</div>
+<p class="extra">Integração de sistemas e análise de dados: sob orçamento. Me conta o que você precisa.</p>
+</div></section>
 <section style="background:var(--fundo)"><div class="wrap">
+<h2>Veja exemplos</h2>
+<p class="sub">Modelos de demonstração com negócios fictícios, para você ver como fica.</p>
+<div class="exemplos">
+<a class="ex" href="exemplos/barbearia/"><b>Barbearia Exemplo</b><span>Site para barbearia com agenda pelo WhatsApp</span><em>Abrir exemplo →</em></a>
+<a class="ex" href="exemplos/salao/"><b>Studio Demo Beleza</b><span>Site para salão de beleza</span><em>Abrir exemplo →</em></a>
+</div>
+</div></section>
+<section><div class="wrap">
 <h2>Como funciona</h2>
 <p class="sub">Sem complicação e sem você precisar entender de tecnologia.</p>
 <ol class="passos">
@@ -69,6 +102,14 @@ footer{padding:28px 0;color:var(--cinza);font-size:.9rem}footer .wrap{display:fl
 <li><h3>Eu monto</h3><p>Preparo a solução e te mostro funcionando antes de qualquer compromisso.</p></li>
 <li><h3>Você usa</h3><p>Fica tudo pronto no seu celular, e eu continuo por perto para ajustes.</p></li>
 </ol>
+</div></section>
+<section><div class="wrap">
+<h2>Perguntas frequentes</h2>
+<details><summary>Preciso de computador?</summary><p>Não. Tudo funciona no seu celular, no WhatsApp Business, que é gratuito.</p></details>
+<details><summary>Como funciona o primeiro mês grátis?</summary><p>Você paga só a instalação. A mensalidade de R$ 49 começa no segundo mês, se você quiser continuar.</p></details>
+<details><summary>E se eu quiser cancelar?</summary><p>Sem multa e sem fidelidade. É só me avisar pelo WhatsApp.</p></details>
+<details><summary>Como eu pago?</summary><p>Por Pix: metade para começar e metade na entrega.</p></details>
+<details><summary>Você atende fora de Fortaleza?</summary><p>Sim. Tudo é feito online, para qualquer cidade do Brasil.</p></details>
 </div></section>
 <section class="final"><div class="wrap">
 <h2>Bora deixar seu atendimento no automático?</h2>
